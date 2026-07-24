@@ -10,8 +10,11 @@ Here is a list:
 
   + Item 1
   + Item 2
+  + Item 2.5
   + Item 3
 
 For more information about Markdown syntax, see the [Markdown Cheat Sheet](https://www.markdownguide.org/cheat-sheet/).
 
 This is a new line in the README file
+
+More additional updates!
